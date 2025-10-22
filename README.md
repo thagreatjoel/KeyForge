@@ -72,3 +72,5 @@ This open-source build features per-key diodes, USB-C, and simple hand-soldering
 This project is released under the **MIT License**.  
 Feel free to modify, build, and share your version!
 
+
+> 💡 This entire project, including the schematic and PCB routing, was fully designed and built on a mobile device using EasyEDA Web.
